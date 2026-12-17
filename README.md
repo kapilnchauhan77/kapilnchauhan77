@@ -1,25 +1,27 @@
 [![Kapil Chauhan, Principal AI Engineer](./kapil.png)](https://kapilchauhan.is-a.dev/)
 
-I lead AI engineering at **Procys / Openprovider**. When an AI system flags an invoice or spots a discrepancy in an insurance application, I want the person reviewing it to know exactly where to look.
+I work on deception in AI systems and human speech. **When an answer sounds convincing, how do we check it?**
 
-[Portfolio](https://kapilchauhan.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/kapil-c-887b8b179/) · [Writing](https://medium.com/@kapilnchauhan77) · [Book a call](https://cal.com/kapil-chauhan-d4soda/30min)
+[Portfolio](https://kapilchauhan.is-a.dev/) · [Connect](https://www.linkedin.com/in/kapil-c-887b8b179/) · [Writing](https://medium.com/@kapilnchauhan77) · [Book a call](https://cal.com/kapil-chauhan-d4soda/30min)
 
-## AI in production
+## Deception and assessment integrity
 
-| Project | What I helped build |
+**AI agents.** An agent says the tests passed. Did it test the latest change? I built software that checks those claims against changed files and recorded checks. Another agent independently reviews the work.
+
+**AI-written answers.** My system searches for sources of paraphrased passages, then checks unmatched text for AI authorship. Across three language models, my classifier achieved **92% to 96% recall** at about **90% precision** in my evaluation.
+
+**Human speech.** Can we distinguish a rehearsed answer from a spontaneous one? I built a classifier for spontaneous speech in English assessments. Spontaneity alone can’t establish whether someone intended to deceive.
+
+## Research results
+
+| Result | Method |
 | --- | --- |
-| [Inperio](https://kapilchauhan.is-a.dev/case/inperio.html) | AMIE, Inperio's AI underwriter, saves **£20,000 a month** in operating costs. It checks insurance submissions against claims and regulatory records, then cites the evidence for underwriters to review. |
-| [Arogya](https://kapilchauhan.is-a.dev/case/arogya.html) | Arogya helps **hundreds of doctors** with inpatient care. Its AI scribe drafts notes during rounds. A clinician decides what goes into the chart. |
-| [Procys](https://kapilchauhan.is-a.dev/case/procys.html) | An invoice pipeline combines OCR with language models to extract line items and tax amounts. It flags uncertain fields and gives reviewers the document context. |
+| **2nd on the leaderboard at submission** | My deep Q-learning agent [solved pole balancing in four episodes](https://github.com/kapilnchauhan77/CartPole_DQN). |
+| **5th on the leaderboard at submission** | I fine-tuned an entailment model for text classification and tested each custom layer’s contribution. |
+| **97.95% validation accuracy** | I [fine-tuned a model](https://github.com/kapilnchauhan77/Disfluency-Detection) to detect repetitions and self-corrections in questions. |
 
-Earlier, I worked on retrieval systems at **Simform** and speech and writing assessments at **Mercer Mettl**. I earned the Google Cloud Professional Data Engineer certification.
+## Engineering in production
 
-## Public projects
+I built a writing simulator that scaled to **3.5 million concurrent users**. I helped build underwriting software that saves **£20,000 a month** and clinical software that drafts notes for hundreds of doctors to review.
 
-I built **[aops](https://github.com/kapilnchauhan77/aops)** so another coding agent can pick up where the first one stopped. If Claude Code hits a quota mid-task, Codex can inspect the changes and run the tests. [Try the handoff demo](https://kapilnchauhan77.github.io/aops/).
-
-I fine-tuned **[BERT on Disfl-QA](https://github.com/kapilnchauhan77/Disfluency-Detection)** to classify whether a question contains a speech disfluency. The model reached **97.95% validation accuracy**.
-
-**[The Bend](https://github.com/kapilnchauhan77/the-bend-community-app)** is a community app where neighbors can post gigs, sell materials and borrow equipment.
-
-**[CNN Attention](https://github.com/kapilnchauhan77/CNN-Attention)** visualizes which parts of an image a neural network uses to tell cats and dogs apart.
+I contributed two safeguards to an open source AI security tool. I [prevented failed restores from switching defensive sessions into offensive mode](https://github.com/BitterSecurity/Decepticon/pull/1347) and [added verified backups before upgrades](https://github.com/BitterSecurity/Decepticon/pull/1346).
