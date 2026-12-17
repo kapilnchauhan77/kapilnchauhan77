@@ -24,4 +24,4 @@ I work on deception in AI systems and human speech. **When an answer sounds conv
 
 I built a writing simulator that scaled to **3.5 million concurrent users**. I helped build underwriting software that saves **£20,000 a month** and clinical software that drafts notes for hundreds of doctors to review.
 
-I contributed two safeguards to an open source AI security tool. I [prevented failed restores from switching defensive sessions into offensive mode](https://github.com/BitterSecurity/Decepticon/pull/1347) and [added verified backups before upgrades](https://github.com/BitterSecurity/Decepticon/pull/1346).
+I contributed to an open source AI security tool. I [prevented failed restores from switching defensive sessions into offensive mode](https://github.com/BitterSecurity/Decepticon/pull/1347) and [added verified backups before upgrades](https://github.com/BitterSecurity/Decepticon/pull/1346).
