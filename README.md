@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I build AI software that reduces paperwork for underwriters, doctors and finance teams. Clients hire me to develop new products or automate document review and data entry in their existing systems.
+I build AI software that reduces paperwork for underwriters, doctors and finance teams. I am the the one people call to develop new products or automate document review and data entry in their existing systems.
 
 [Case studies](https://kapilchauhan.is-a.dev/case/) · [Discuss a project](https://cal.com/kapil-chauhan-d4soda/30min) · [Email me](mailto:kapilnchauhan77@gmail.com)
 
